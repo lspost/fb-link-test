@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Facebook post link test</title>
+<style>
+body{font:16px/1.45 -apple-system,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px;color:#1c1e21;background:#fff}
+h1{font-size:1.35rem;margin:.2em 0} h2{font-size:1.1rem;margin:1.6em 0 .2em}
+.d{margin:0 0 .5em;color:#65676b} ol{list-style:none;padding:0;margin:0}
+li{border:1px solid #dadde1;border-radius:10px;margin:8px 0;padding:10px 12px}
+li a{display:block;font-size:1.05rem;text-decoration:none;color:#0b57d0;padding:4px 0}
+li a b{display:inline-block;min-width:2.2em;color:#1c1e21}
+.why{display:block;color:#65676b;font-size:.9rem} .url{display:block;font:12px/1.3 ui-monospace,monospace;color:#8a8d91;word-break:break-all;margin-top:4px}
+.box{background:#f0f2f5;border-radius:10px;padding:10px 14px} .box li{border:0;padding:2px 0;margin:0} .box ol{list-style:disc;padding-left:1.2em}
+code{font-size:.9em} #ua{font:12px ui-monospace,monospace;word-break:break-all;color:#65676b}
+</style></head><body>
+<h1>Facebook post link test</h1>
+<p>Each block below links to <b>one post</b> on the public test page <b>Louis Testing</b>, written in different URL formats. We want to know which formats open the post in the Facebook app.</p>
+<div class="box"><b>How to test</b><ol>
+<li>Make sure the Facebook app is installed and logged in.</li>
+<li>Open this page in Safari (iPhone) or Chrome (Android). Tap each link, then come back here.</li>
+<li>For each code (A1, A2, …), note: <b>App, post shown</b> · <b>App, “This isn't available”</b> · <b>Browser, post shown</b> · <b>Browser, login screen or error</b>.</li>
+<li>If a link opens in the browser instead of the app, long-press it, choose “Open in Facebook” (or similar), and note that you did.</li>
+<li>Send your phone model, OS version and Facebook app version with your results (the text under “Your browser” at the bottom helps).</li>
+</ol></div>
+<section><h2>P · Control: the page itself</h2><p class="d">If these don't open, the problem is the page or your account, not the link format.</p><ol>
+<li><a href="https://www.facebook.com/110496758039760" target="_blank" rel="nofollow noopener"><b>P1</b> Page, by page ID</a><span class="url">https://www.facebook.com/110496758039760</span></li>
+<li><a href="https://www.facebook.com/182788434259787" target="_blank" rel="nofollow noopener"><b>P2</b> Page, by permalink ID</a><span class="url">https://www.facebook.com/182788434259787</span></li>
+<li><a href="https://www.facebook.com/100075858948298" target="_blank" rel="nofollow noopener"><b>P3</b> Page, by profile ID</a><span class="url">https://www.facebook.com/100075858948298</span></li>
+</ol></section>
+<section><h2>A · Text-only post</h2><p class="d">starts “Integer scelerisque nisi sed aliquet…”, 11 Sep 2025</p><ol>
+<li><a href="https://www.facebook.com/110496758039760_798195979385693" target="_blank" rel="nofollow noopener"><b>A1</b> Composite <code>{pageID}_{postID}</code></a><span class="why">What the plugin uses today (the reported failure)</span><span class="url">https://www.facebook.com/110496758039760_798195979385693</span></li>
+<li><a href="https://www.facebook.com/182788434259787/posts/798195979385693" target="_blank" rel="nofollow noopener"><b>A2</b> Facebook's <code>permalink_url</code></a><span class="why">Fix option 1: the link Facebook's API gives for the post</span><span class="url">https://www.facebook.com/182788434259787/posts/798195979385693</span></li>
+<li><a href="https://www.facebook.com/110496758039760/posts/798195979385693" target="_blank" rel="nofollow noopener"><b>A3</b> <code>{pageID}/posts/{postID}</code></a><span class="why">Fix option 2: page ID + /posts/</span><span class="url">https://www.facebook.com/110496758039760/posts/798195979385693</span></li>
+<li><a href="https://www.facebook.com/100075858948298/posts/798195979385693" target="_blank" rel="nofollow noopener"><b>A4</b> <code>{profileID}/posts/{postID}</code></a><span class="why">Where Facebook's desktop site redirects option 2</span><span class="url">https://www.facebook.com/100075858948298/posts/798195979385693</span></li>
+<li><a href="https://www.facebook.com/permalink.php?story_fbid=798195979385693&amp;id=110496758039760" target="_blank" rel="nofollow noopener"><b>A5</b> <code>permalink.php</code>, page ID</a><span class="why">Older Facebook format</span><span class="url">https://www.facebook.com/permalink.php?story_fbid=798195979385693&amp;id=110496758039760</span></li>
+<li><a href="https://www.facebook.com/permalink.php?story_fbid=798195979385693&amp;id=182788434259787" target="_blank" rel="nofollow noopener"><b>A6</b> <code>permalink.php</code>, permalink ID</a><span class="why">Older Facebook format</span><span class="url">https://www.facebook.com/permalink.php?story_fbid=798195979385693&amp;id=182788434259787</span></li>
+</ol></section>
+<section><h2>B · Single-photo post</h2><p class="d">a photo, no caption, 13 Apr 2026</p><ol>
+<li><a href="https://www.facebook.com/110496758039760_965242172681072" target="_blank" rel="nofollow noopener"><b>B1</b> Composite <code>{pageID}_{postID}</code></a><span class="why">What the plugin uses today (the reported failure)</span><span class="url">https://www.facebook.com/110496758039760_965242172681072</span></li>
+<li><a href="https://www.facebook.com/182788434259787/posts/965242172681072" target="_blank" rel="nofollow noopener"><b>B2</b> Facebook's <code>permalink_url</code></a><span class="why">Fix option 1: the link Facebook's API gives for the post</span><span class="url">https://www.facebook.com/182788434259787/posts/965242172681072</span></li>
+<li><a href="https://www.facebook.com/110496758039760/posts/965242172681072" target="_blank" rel="nofollow noopener"><b>B3</b> <code>{pageID}/posts/{postID}</code></a><span class="why">Fix option 2: page ID + /posts/</span><span class="url">https://www.facebook.com/110496758039760/posts/965242172681072</span></li>
+<li><a href="https://www.facebook.com/100075858948298/posts/965242172681072" target="_blank" rel="nofollow noopener"><b>B4</b> <code>{profileID}/posts/{postID}</code></a><span class="why">Where Facebook's desktop site redirects option 2</span><span class="url">https://www.facebook.com/100075858948298/posts/965242172681072</span></li>
+<li><a href="https://www.facebook.com/permalink.php?story_fbid=965242172681072&amp;id=110496758039760" target="_blank" rel="nofollow noopener"><b>B5</b> <code>permalink.php</code>, page ID</a><span class="why">Older Facebook format</span><span class="url">https://www.facebook.com/permalink.php?story_fbid=965242172681072&amp;id=110496758039760</span></li>
+<li><a href="https://www.facebook.com/permalink.php?story_fbid=965242172681072&amp;id=182788434259787" target="_blank" rel="nofollow noopener"><b>B6</b> <code>permalink.php</code>, permalink ID</a><span class="why">Older Facebook format</span><span class="url">https://www.facebook.com/permalink.php?story_fbid=965242172681072&amp;id=182788434259787</span></li>
+<li><a href="https://www.facebook.com/photo.php?fbid=965242092681080&amp;set=a.182640364274594&amp;type=3" target="_blank" rel="nofollow noopener"><b>B7</b> <code>photo.php?fbid=</code></a><span class="why">What the plugin's “Link text to Facebook post” uses</span><span class="url">https://www.facebook.com/photo.php?fbid=965242092681080&amp;set=a.182640364274594&amp;type=3</span></li>
+</ol></section>
+<section><h2>C · Multi-photo post</h2><p class="d">several photos, no caption, 30 Jul 2026</p><ol>
+<li><a href="https://www.facebook.com/110496758039760_1053924040479551" target="_blank" rel="nofollow noopener"><b>C1</b> Composite <code>{pageID}_{postID}</code></a><span class="why">What the plugin uses today (the reported failure)</span><span class="url">https://www.facebook.com/110496758039760_1053924040479551</span></li>
+<li><a href="https://www.facebook.com/182788434259787/posts/1053924040479551" target="_blank" rel="nofollow noopener"><b>C2</b> Facebook's <code>permalink_url</code></a><span class="why">Fix option 1: the link Facebook's API gives for the post</span><span class="url">https://www.facebook.com/182788434259787/posts/1053924040479551</span></li>
+<li><a href="https://www.facebook.com/110496758039760/posts/1053924040479551" target="_blank" rel="nofollow noopener"><b>C3</b> <code>{pageID}/posts/{postID}</code></a><span class="why">Fix option 2: page ID + /posts/</span><span class="url">https://www.facebook.com/110496758039760/posts/1053924040479551</span></li>
+<li><a href="https://www.facebook.com/100075858948298/posts/1053924040479551" target="_blank" rel="nofollow noopener"><b>C4</b> <code>{profileID}/posts/{postID}</code></a><span class="why">Where Facebook's desktop site redirects option 2</span><span class="url">https://www.facebook.com/100075858948298/posts/1053924040479551</span></li>
+<li><a href="https://www.facebook.com/permalink.php?story_fbid=1053924040479551&amp;id=110496758039760" target="_blank" rel="nofollow noopener"><b>C5</b> <code>permalink.php</code>, page ID</a><span class="why">Older Facebook format</span><span class="url">https://www.facebook.com/permalink.php?story_fbid=1053924040479551&amp;id=110496758039760</span></li>
+<li><a href="https://www.facebook.com/permalink.php?story_fbid=1053924040479551&amp;id=182788434259787" target="_blank" rel="nofollow noopener"><b>C6</b> <code>permalink.php</code>, permalink ID</a><span class="why">Older Facebook format</span><span class="url">https://www.facebook.com/permalink.php?story_fbid=1053924040479551&amp;id=182788434259787</span></li>
+</ol></section>
+<section><h2>D · Reel (optional)</h2><p class="d">a short video post, 4 Mar 2026</p><ol>
+<li><a href="https://www.facebook.com/110496758039760_934286709109952" target="_blank" rel="nofollow noopener"><b>D1</b> Composite <code>{pageID}_{postID}</code></a><span class="why">What the plugin uses today</span><span class="url">https://www.facebook.com/110496758039760_934286709109952</span></li>
+<li><a href="https://www.facebook.com/reel/1502787911410208/" target="_blank" rel="nofollow noopener"><b>D2</b> Facebook's <code>permalink_url</code> (a /reel/ link)</a><span class="why">Fix option 1</span><span class="url">https://www.facebook.com/reel/1502787911410208/</span></li>
+</ol></section>
+<h2>Your browser</h2><p id="ua"></p>
+<script>document.getElementById('ua').textContent=navigator.userAgent;</script>
+<p class="d">Links use the same <code>target="_blank" rel="nofollow noopener"</code> as the Facebook Feed plugin's “View on Facebook” link.</p>
+</body></html>
